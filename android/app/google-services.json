@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "768695949845",
+    "project_id": "kinsuiexpressdb",
+    "storage_bucket": "kinsuiexpressdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768695949845:android:3cff76e0aa6070015f8c1c",
+        "android_client_info": {
+          "package_name": "com.example.kinsuiexpress"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_HWMeLKulngeZTlhUPYUd30pRBFmD-tY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
